@@ -1,7 +1,7 @@
 {
   "current_node": {
     "file": "game/scripts/episode11/update11.rpy",
-    "line": 49675
+    "line": 49711
   },
   "game_version": "0.12.0",
   "renpy_version": "7.4.10.2178",
@@ -27,237 +27,6 @@
     "_game_menu_screen": "save",
     "_history": true,
     "_history_list": [
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          10701
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_ho_derek_label_dee76468"
-        },
-        "what": "You do you, ass man. I don't want you to feel like I'm dragging you down with me if you want to be a nerd.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Derek",
-        "who_args": {
-          "color": "#0066ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          10702
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_ho_derek_label_2b1db205"
-        },
-        "what": "But I'll still save you a seat while I'm here.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Derek",
-        "who_args": {
-          "color": "#0066ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          10706
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_ho_derek_label_1c323397"
-        },
-        "what": "It is snowing a lot.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Isabella",
-        "who_args": {
-          "color": "#d8f2ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          10708
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_ho_derek_label_aa305132"
-        },
-        "what": "I hope it stops snowing before we leave because I didn't bring a jacket.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Nick",
-        "who_args": {
-          "color": "#ffaf05",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          10710
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_ho_derek_label_d5d53b19"
-        },
-        "what": "Why wouldn't you bring a jacket? You could get pneumonia.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Isabella",
-        "who_args": {
-          "color": "#d8f2ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          10712
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_ho_derek_label_5b79bc5f"
-        },
-        "what": "Because I'm wearing this warm sweater, and it wasn't cold when we left earlier today.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Nick",
-        "who_args": {
-          "color": "#ffaf05",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          10714
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_ho_derek_label_423e3774"
-        },
-        "what": "But it's cold now. Did you not think that this would take you all evening?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Isabella",
-        "who_args": {
-          "color": "#d8f2ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
       {
         "__version__": 0,
         "image_tag": null,
@@ -8276,15 +8045,246 @@
         "window_args": {
           "style": "say_window"
         }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          11300
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_quinn_dt_label_36d21d54"
+        },
+        "what": "Go to your bitch ass friend. She's alive for now.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Buddy",
+        "who_args": {
+          "color": "#29662e",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          11301
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_quinn_dt_label_d323f8d6"
+        },
+        "what": "Mick dropped her off at her mom's place.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Buddy",
+        "who_args": {
+          "color": "#29662e",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          11302
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_quinn_dt_label_eba16618"
+        },
+        "what": "It's always good to know your customer, right?",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Buddy",
+        "who_args": {
+          "color": "#29662e",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          11304
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_quinn_dt_label_df997a3b"
+        },
+        "what": "What?",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Quinn",
+        "who_args": {
+          "color": "#a0abff",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          11306
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_quinn_dt_label_5107d992"
+        },
+        "what": "Bring me the money. All of it. Tonight. I'm done playing games.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Buddy",
+        "who_args": {
+          "color": "#29662e",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          11307
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_quinn_dt_label_edc8eaf9"
+        },
+        "what": "Let me hear you say it, you fucking rat!",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Buddy",
+        "who_args": {
+          "color": "#29662e",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          11309
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_quinn_dt_label_288734a0"
+        },
+        "what": "I'll bring it. I'll bring it...",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Quinn",
+        "who_args": {
+          "color": "#a0abff",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
       }
     ],
     "_kwargs": null,
-    "_last_raw_what": "You work for me now, which is hilarious because that's what you were supposed to be doing in the first place.",
+    "_last_raw_what": "I'll bring it. I'll bring it...",
     "_last_say_kwargs": {
       "interact": true
     },
-    "_last_say_what": "You work for me now, which is hilarious because that's what you were supposed to be doing in the first place.",
-    "_last_say_who": "bd",
+    "_last_say_what": "I'll bring it. I'll bring it...",
+    "_last_say_who": "qu",
     "_menu": false,
     "_nvl_language": null,
     "_old_game_menu_screen": "<type>",
@@ -8311,7 +8311,7 @@
         "parent": [
           "default"
         ],
-        "prefix": "idle_",
+        "prefix": "hover_",
         "properties": []
       },
       "transform_event": "show",
@@ -8354,7 +8354,7 @@
         "parent": [
           "default"
         ],
-        "prefix": "idle_",
+        "prefix": "hover_",
         "properties": []
       },
       "transform_event": "show",
