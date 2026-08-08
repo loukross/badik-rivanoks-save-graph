@@ -3,7 +3,8 @@
   "schema": 1,
   "space": {
     "favorite_vars": [
-      "totalDikChoices"
+      "totalDikChoices",
+      "totalChickChoices"
     ],
     "label": "BaDIK - u/rivanoks",
     "lineage_validity_expr": "delta('totalDikChoices') >= 0 && delta('totalChickChoices') >= 0",
