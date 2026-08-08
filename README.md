@@ -16,7 +16,7 @@ playthroughs belongs to them.
 
 Ren'Py [executes code contained in a save file when it loads one](https://www.renpy.org/doc/html/security.html).
 That is true of every `.save` anywhere, not just these. Load them only if you accept
-that risk, and prefer a game install you do not mind rebuilding.
+that risk.
 
 ## Using it
 
@@ -29,8 +29,8 @@ installs:
 
 | Save location | Install | Covers |
 |---|---|---|
-| 0 | Being a DIK **v0.8.3** | Episodes 1–8 (Seasons 1 and 2) |
-| 1 | Being a DIK **v0.11.1** | Episodes 9–11 (Season 3) |
+| 0 | Being a DIK **<= v0.8.x** | Episodes 1–8 (Seasons 1 and 2) |
+| 1 | Being a DIK **>= v0.11.x** | Episodes 9+ (Season 3) |
 
 Give it each install's `game/saves/` folder in that order. The library records which
 install every save point came from, so restoring one always writes it to the right
