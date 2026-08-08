@@ -1,7 +1,7 @@
 {
   "current_node": {
     "file": "game/scripts/freeroam/episode11/ep11_freeroam_diks_events.rpy",
-    "line": 140252
+    "line": 141173
   },
   "game_version": "0.12.0",
   "renpy_version": "7.4.10.2178",
@@ -27,1392 +27,6 @@
     "_game_menu_screen": "save",
     "_history": true,
     "_history_list": [
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14403
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_e78eba01_1"
-        },
-        "what": "No.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14405
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_eace699f"
-        },
-        "what": "Personal best at the gym?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14407
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_e78eba01_2"
-        },
-        "what": "No.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14409
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_b354c80a"
-        },
-        "what": "Had a protein shake.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14411
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_165d8403"
-        },
-        "what": "That and...",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14413
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_434deb10"
-        },
-        "what": "Played video games?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14415
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_e78eba01_3"
-        },
-        "what": "No.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14417
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_dd15bbea"
-        },
-        "what": "Drank beer?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14419
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_e78eba01_4"
-        },
-        "what": "No.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14421
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_e05a3bb2"
-        },
-        "what": "Man, you didn't do a lot today.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14423
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_42664825"
-        },
-        "what": "I shaved my balls, man.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14425
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_98bc2c7f"
-        },
-        "what": "Why would you tell me that?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14427
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_188a9eb6"
-        },
-        "what": "And that's how you do it.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Dawe",
-        "who_args": {
-          "color": "#45ebf7",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14429
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_aba565a7"
-        },
-        "what": "Do what?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14431
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_15d34c07"
-        },
-        "what": "I just secured the HOTs for our Christmas party.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Dawe",
-        "who_args": {
-          "color": "#45ebf7",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14433
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_03143ba0"
-        },
-        "what": "That is awesome.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14434
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_6ca02511"
-        },
-        "what": "Meh. Who needs them?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14436
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_d0b10772"
-        },
-        "what": "Even if you don't like them, you should be happy to know that the DIKs won't have them at their party.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Dawe",
-        "who_args": {
-          "color": "#45ebf7",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14438
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_f7aebf58"
-        },
-        "what": "Fuck the fucking DIKs.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Caleb",
-        "who_args": {
-          "color": "#4f80db",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14440
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_3cf3f59f"
-        },
-        "what": "What about New Year's?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Anthony",
-        "who_args": {
-          "color": "#5623ff",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14442
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_jocks_label_927c960c"
-        },
-        "what": "Caleb is right. Fuck the DIKs! I'm not planning on giving that one up either. I feel the HOTs owe us New Year's, too.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Dawe",
-        "who_args": {
-          "color": "#45ebf7",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14446
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_fbe58789"
-        },
-        "what": "So, you went through with it?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Sage",
-        "who_args": {
-          "color": "#BCB88A",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14448
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_4e6ad0e3"
-        },
-        "what": "Yes. I'm all set up starting next semester. I've got a student loan now.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14450
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_92df29c8"
-        },
-        "what": "That's awesome... Congrats.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Sage",
-        "who_args": {
-          "color": "#BCB88A",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14452
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_ba42f342"
-        },
-        "what": "Thank you. It's a surreal feeling...",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14453
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_f6316a9e"
-        },
-        "what": "But I'm not completely out of the woods yet. There's still one matter that remains.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14455
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_a5aa52e3"
-        },
-        "what": "Talking to your dad?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Sage",
-        "who_args": {
-          "color": "#BCB88A",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14457
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_22b573ce"
-        },
-        "what": "He will realize something is wrong when it's time to pay my tuition.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14459
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_abe9f1f3"
-        },
-        "what": "Are you nervous?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Sage",
-        "who_args": {
-          "color": "#BCB88A",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14461
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_c4bd690c"
-        },
-        "what": "I thought I'd be nervous. I should be nervous. But I'm not.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14463
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_5b4b76ac"
-        },
-        "what": "How will you do it?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Sage",
-        "who_args": {
-          "color": "#BCB88A",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14465
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_97bb474a"
-        },
-        "what": "I will tell him how it is. That I've decided to fund college independently in a way that doesn't involve him.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14466
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_89ca7321"
-        },
-        "what": "I will thank him for lending me the money for one semester and that I won't need his money from now on.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14468
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_10794acd"
-        },
-        "what": "At this point, he'll probably get mad. And that's why Derek will be there with me to help defuse the situation.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14469
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_8c468033"
-        },
-        "what": "And I will tell Dad that I'll pay him back what I owe him and that he will have to decide.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14471
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_168421ab"
-        },
-        "what": "Decide on what?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Sage",
-        "who_args": {
-          "color": "#BCB88A",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14473
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_2658ee85"
-        },
-        "what": "If he can ever be ok with having a daughter who is gay or not.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14474
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_8bc82b05"
-        },
-        "what": "And if he can't... I will tell him that the day Mom passes away is the last day I pretend to be his daughter.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14475
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_563f1070"
-        },
-        "what": "And that every day until that day, I'll do it for Mom - not for him.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14477
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_0c02d09c"
-        },
-        "what": "You're going to say that to him?",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Sage",
-        "who_args": {
-          "color": "#BCB88A",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14479
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_1208af0f"
-        },
-        "what": "Believe me when I say I've had these thoughts for a long time.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
-      {
-        "__version__": 0,
-        "image_tag": null,
-        "kind": "adv",
-        "multiple": null,
-        "rollback_identifier": [
-          1786174466.605984,
-          14480
-        ],
-        "show_args": {},
-        "voice": {
-          "auto_filename": null,
-          "filename": null,
-          "sustain": false,
-          "tag": null,
-          "tlid": "ep11_maya_label_34192f49"
-        },
-        "what": "I want to give him a final chance on my terms. And if he can't accept that, I won't accept him as my dad.",
-        "what_args": {
-          "slow_abortable": true,
-          "style": "say_dialogue",
-          "substitute": false
-        },
-        "who": "Maya",
-        "who_args": {
-          "color": "#a7f442",
-          "style": "say_label",
-          "substitute": false
-        },
-        "window_args": {
-          "style": "say_window"
-        }
-      },
       {
         "__version__": 0,
         "image_tag": null,
@@ -8276,15 +6890,1401 @@
         "window_args": {
           "style": "say_window"
         }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15499
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_0971df43"
+        },
+        "what": "*{i}Lick lick{/i}*",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15501
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_53d3cd71"
+        },
+        "what": "Fuck...",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15503
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_6f64ac79"
+        },
+        "what": "*{i}Suck suck{/i}*",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15505
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_4af7d54b"
+        },
+        "what": "Ahh... That feels amazing.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15506
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_6f64ac79_1"
+        },
+        "what": "*{i}Suck suck{/i}*",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15509
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_2fe4a924"
+        },
+        "what": "*{i}Suck suck glug glug{/i}*",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15512
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_b1ce32c5"
+        },
+        "what": "Damn, you get hard fast.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15514
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_5e0b81c1"
+        },
+        "what": "Yeah... You found the on-switch, alright.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15516
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_f2e127c1"
+        },
+        "what": "I'd hate to see the day when you need Viagra. You're gonna need a full bottle of pills to get this one up.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15520
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_fa54aca8"
+        },
+        "what": "Get over here and fuck me, Nick.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15522
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_902eec89"
+        },
+        "what": "I need it inside me.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15549
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_94fc567c"
+        },
+        "what": "*{i}Moans{/i}* Slide it right in, Nick...",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15553
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_420eecc7"
+        },
+        "what": "*{i}Moans{/i}* Fuck, yes. Give me that fat cock.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15554
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_fdee6b7f"
+        },
+        "what": "Damn, you're wet.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15555
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_label_b971443f"
+        },
+        "what": "I told you I was horny.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15567
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_d1aa2c56"
+        },
+        "what": "*{i}Moans{/i}* Fuck me, Nick... Use my pussy how you want.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15575
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_8427f39c"
+        },
+        "what": "*{i}Moans{/i}* Yes! Fuck my ass...",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15585
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_2d86bb3f"
+        },
+        "what": "Hnn... I wanna ride you until you cum. But don't cum yet...",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15588
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_0b069bd0"
+        },
+        "what": "Shit... You better slow down, then.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15589
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_0cccce5a"
+        },
+        "what": "No... *{i}Moans{/i}* This is just how I like it.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15595
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_71033055"
+        },
+        "what": "*{i}Moans{/i}* Yes... Bend me. Break me.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15598
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_f7508939"
+        },
+        "what": "Your ass feels so good around my cock.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15601
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_dc191a68"
+        },
+        "what": "You're fucking me so good.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15686
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_a1229eea"
+        },
+        "what": "I'm gonna cum.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15687
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_18903d2c"
+        },
+        "what": "Cum inside. I'm not gonna clean up in here.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15690
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_ba60d710_1"
+        },
+        "what": "I'm cumming...",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15692
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_914ca21b_2"
+        },
+        "what": "Ahh!!! Fuck!",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15693
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_59c713b1_1"
+        },
+        "what": "Hngn! God! Empty your load in me, Nick. Cum!",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15696
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_d9d87eea_1"
+        },
+        "what": "Are you done?",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15697
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_678bd9dd_1"
+        },
+        "what": "Yeah... That was so good.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15699
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_3bbdc082"
+        },
+        "what": "Totally... That was what I needed. Thanks, Nick.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15701
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_caf8175b"
+        },
+        "what": "The pleasure was mine. I'm up for it anytime, so that you know.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15703
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_61b6d0a0"
+        },
+        "what": "Haha, you're not that hard to persuade. That's good to know. Then I'll know where to drop by.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15705
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_6b57510e"
+        },
+        "what": "How's my hair?",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15707
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_83059494"
+        },
+        "what": "You look like you just exercised.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15709
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_sarah_lewd_loop_label_3657c957"
+        },
+        "what": "Ok, I'll tell Lily you forced me to carry some boxes.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Sarah",
+        "who_args": {
+          "color": "#ee134a",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15739
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_fr_deco_ari2_event_label_4c43c605"
+        },
+        "what": "Oh, Nick!",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Arieth",
+        "who_args": {
+          "color": "#FF906A",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15740
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_fr_deco_ari2_event_label_5c9fbbe8"
+        },
+        "what": "Wanna buy some condoms?",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Arieth",
+        "who_args": {
+          "color": "#FF906A",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15743
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_fr_deco_ari2_event_label_c6be051f"
+        },
+        "what": "No thanks. I'm all set.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15745
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_fr_deco_ari2_event_label_77c818e7"
+        },
+        "what": "Not even one condom? You never know when you're gonna need it.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Arieth",
+        "who_args": {
+          "color": "#FF906A",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15747
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_fr_deco_ari2_event_label_8e0498e8"
+        },
+        "what": "Maybe another time. I didn't bring any money.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Nick",
+        "who_args": {
+          "color": "#ffaf05",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
+      },
+      {
+        "__version__": 0,
+        "image_tag": null,
+        "kind": "adv",
+        "multiple": null,
+        "rollback_identifier": [
+          1786174466.605984,
+          15749
+        ],
+        "show_args": {},
+        "voice": {
+          "auto_filename": null,
+          "filename": null,
+          "sustain": false,
+          "tag": null,
+          "tlid": "ep11_fr_deco_ari2_event_label_4c62c7e4"
+        },
+        "what": "I'm gonna hold you to that.",
+        "what_args": {
+          "slow_abortable": true,
+          "style": "say_dialogue",
+          "substitute": false
+        },
+        "who": "Arieth",
+        "who_args": {
+          "color": "#FF906A",
+          "style": "say_label",
+          "substitute": false
+        },
+        "window_args": {
+          "style": "say_window"
+        }
       }
     ],
     "_kwargs": null,
-    "_last_raw_what": "*{i}Lick lick{/i}*",
+    "_last_raw_what": "Good job! It's starting to look Christmassy.",
     "_last_say_kwargs": {
       "interact": true
     },
-    "_last_say_what": "*{i}Lick lick{/i}*",
-    "_last_say_who": "sar",
+    "_last_say_what": "Good job! It's starting to look Christmassy.",
+    "_last_say_who": "mc",
     "_menu": false,
     "_nvl_language": null,
     "_old_game_menu_screen": "<type>",
@@ -9101,8 +9101,8 @@
     "currentActivity": 0,
     "currentBlockNumber": 3,
     "currentEpisode": 11,
-    "currentEvent": "ep11_fr_deco_sarah_event_label",
-    "currentFreeRoamLabel": "ep11_hots_fr1_lobby_label",
+    "currentEvent": "ep11_fr_deco_sage_event_label",
+    "currentFreeRoamLabel": "ep11_hots_fr1_lr_label",
     "currentImage": "",
     "currentNotebookPage": 4,
     "currentPPRoundLabel": "",
@@ -9923,8 +9923,6 @@
     "episodeIsEnding": false,
     "episode_title_name": "",
     "event_list": [
-      "ep11_fr_deco_sage_event_label",
-      "ep11_fr_deco_ari2_event_label",
       "ep11_fr_mel_lewd_event_label",
       "ep11_fr_deco_josy_event_label",
       "ep11_fr_deco_sarah_event4_label"
@@ -11652,9 +11650,10 @@
           "Tommy has fucked her as well...",
           "I saw her make out with Jacob at the DIK party...",
           "Arieth misunderstood directions and ended up at the wrong Hell Week party.",
-          "Quinn told me that Arieth is pregnant."
+          "Quinn told me that Arieth is pregnant.",
+          "Arieth tried to sell me condoms."
         ],
-        0
+        1
       ],
       [
         "Ashley",
@@ -12836,9 +12835,10 @@
           "I skipped class and fucked Sarah in her dorm.",
           "Sarah apologized to Maya for the HOTs' ceremony.",
           "I had sex with Sarah using the glory hole at the dorm party. She invited two girls to the stall and they finished me off. Who the hell were those girls!?",
-          "I took a picture together with Sarah and Melanie at the Halloween party."
+          "I took a picture together with Sarah and Melanie at the Halloween party.",
+          "I had sex with Sarah in the HOTs' pool area."
         ],
-        0
+        1
       ],
       [
         "Stanley",
@@ -14656,6 +14656,10 @@
       [
         "riona",
         "• You had sex with Riona during the DIKs' Thanksgiving party in episode 10."
+      ],
+      [
+        "sarah",
+        "• You had sex with Sarah in the HOTs' pool area in episode 11."
       ]
     ],
     "mphone_stats_girl_rank": [],
@@ -19298,11 +19302,11 @@
       "",
       "",
       "Contact Riona",
-      "Help Sarah",
+      "",
       "",
       "Talk to Josy",
       "",
-      "Talk to Arieth"
+      ""
     ],
     "pack_quest_active": false,
     "pack_quest_available": false,
@@ -20329,7 +20333,7 @@
     "red_int": 0,
     "rejectedSage": false,
     "report_text": "• You decided against rolling with Lily.\n\n• Bella discovered that you cheated on your midterms, and you promised you wouldn't do it again.\n\n• You spent some quality time with Josy and told her you're over her.\n\n• You dated Nora, but after she found out you were a student in her class, she broke up with you.\n\n• At the BBQ party, you ate a mushroom and encouraged others to have one too.\n\n• You told Jacob it was cool for him to hook up with Zoey.\n\n• You confronted Patrick when he was being rough with Maya.\n\n• You stole the contract from Patrick at Thanksgiving.\n\n",
-    "result": "sarah",
+    "result": "sage",
     "rew_2d_total_sum": 0,
     "rew_2d_unlocked_sum": 0,
     "rew_cam_total_sum": 0,
@@ -22539,7 +22543,7 @@
     "tmpBool": false,
     "tmpBool2": 0,
     "tmpBool3": false,
-    "tmpInt": 0,
+    "tmpInt": 4,
     "tmpInt2": 0,
     "tmpList": [
       true,
@@ -22727,7 +22731,7 @@
     "triple_turn_to_beat": 15,
     "tutorial_ongoing": false,
     "tutorials": true,
-    "unlockedScenes": 11,
+    "unlockedScenes": 12,
     "vault_unlocked": false,
     "wallet_lvl": 3,
     "wallpapers": 0,
