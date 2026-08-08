@@ -2,7 +2,9 @@
   "app": "renpy-save-graph",
   "schema": 1,
   "space": {
-    "favorite_vars": [],
+    "favorite_vars": [
+      "totalDikChoices"
+    ],
     "label": "BaDIK - u/rivanoks",
     "lineage_validity_expr": "delta('totalDikChoices') >= 0 && delta('totalChickChoices') >= 0",
     "milestone_vars": [
