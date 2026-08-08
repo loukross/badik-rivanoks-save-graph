@@ -1,0 +1,33 @@
+{
+  "app": "renpy-save-graph",
+  "schema": 1,
+  "space": {
+    "favorite_vars": [],
+    "label": "BaDIK - u/rivanoks",
+    "lineage_validity_expr": "delta('totalDikChoices') >= 0 && delta('totalChickChoices') >= 0",
+    "milestone_vars": [
+      "currentEpisode",
+      "badik_chapter"
+    ],
+    "node_hint_format": "{_last_say_who}: {_last_say_what}",
+    "route_targets": [
+      {
+        "expr": "delta('RPmaya') >=0",
+        "name": "Maya"
+      },
+      {
+        "expr": "delta('RPisabella') >= 0",
+        "name": "Isabella"
+      },
+      {
+        "expr": "delta('totalChickChoices') == 0",
+        "name": "Max Dik"
+      },
+      {
+        "expr": "delta('RPsage') >= 0",
+        "name": "Sage"
+      }
+    ],
+    "slot_exclude": "auto-.+|quick-.+"
+  }
+}
