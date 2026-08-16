@@ -4,7 +4,8 @@
   "space": {
     "favorite_vars": [
       "totalDikChoices",
-      "totalChickChoices"
+      "totalChickChoices",
+      "currentEpisode"
     ],
     "label": "BaDIK - u/rivanoks",
     "lineage_validity_expr": "delta('totalDikChoices') >= 0 && delta('totalChickChoices') >= 0",
